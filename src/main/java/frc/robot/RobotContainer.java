@@ -65,7 +65,7 @@ public class RobotContainer {
   private void configureButtonBindings() {
     controller
         .x()
-        .whileTrue(
+        .onTrue(
             Commands.run(
                 () -> {
                   testRig1.applyVolts(1);
@@ -73,7 +73,7 @@ public class RobotContainer {
                 testRig1));
     controller
         .x()
-        .whileFalse(
+        .onFalse(
             Commands.run(
                 () -> {
                   testRig1.applyVolts(0);
@@ -82,7 +82,7 @@ public class RobotContainer {
 
     controller
         .b()
-        .whileTrue(
+        .onTrue(
             Commands.run(
                 () -> {
                   testRig2.applyVolts(1);
@@ -90,7 +90,7 @@ public class RobotContainer {
                 testRig2));
     controller
         .b()
-        .whileTrue(
+        .onFalse(
             Commands.run(
                 () -> {
                   testRig2.applyVolts(0);
